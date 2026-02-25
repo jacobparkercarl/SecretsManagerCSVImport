@@ -71,6 +71,7 @@ Results: 1 created, 1 updated, 1 skipped, 1 failed
 
 ## Notes
 
+- Current CloudShell environments will give you a warning about Boto3/Python 3.9 being deprecated soon. You can ignore that as Cloudshell will automatically update down the line and this will go away. 
 - Requires `boto3` (pre-installed in CloudShell).
 - Uses your active AWS credentials/session. Ensure your IAM identity has `secretsmanager:CreateSecret`, `secretsmanager:PutSecretValue`, and `secretsmanager:UpdateSecret` permissions.
 - Tags are only applied on secret creation, not on updates.
